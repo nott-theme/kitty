@@ -1,18 +1,18 @@
 # NOTT for kitty
 
-Nótt and Dagr, the dark and light variants of [NOTT theme](https://github.com/nott-theme/nott), for kitty.
+Nótt, Rökkr and Dagr, the dark, graphite and light variants of [NOTT theme](https://github.com/nott-theme/nott), for kitty.
 
 <!-- screenshot -->
 
 ## Install
 
-Copy both `.conf` files to `~/.config/kitty/themes/`. Run `kitty +kitten themes` and choose NOTT Nótt or NOTT Dagr.
+Copy the three `.conf` files to `~/.config/kitty/themes/`. Run `kitty +kitten themes` and choose NOTT Nótt, NOTT Rökkr or NOTT Dagr.
 
 ## Manual install
 
 1. Create `~/.config/kitty/themes/`.
-2. Copy `nott.conf` and `dagr.conf` there.
-3. Add `include themes/nott.conf` or `include themes/dagr.conf` at the end of `~/.config/kitty/kitty.conf`.
+2. Copy `nott.conf`, `rokkr.conf` and `dagr.conf` there.
+3. Add `include themes/nott.conf`, `include themes/rokkr.conf` or `include themes/dagr.conf` at the end of `~/.config/kitty/kitty.conf`.
 4. Restart kitty.
 
 ## Contributing
